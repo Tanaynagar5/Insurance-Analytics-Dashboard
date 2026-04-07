@@ -38,8 +38,13 @@ To analyze insurance business performance by tracking KPIs such as revenue, conv
 
 ## 📊 Dashboard Preview
 
+### 🔹 Excel Dashboard
 ![Excel Dashboard](https://github.com/user-attachments/assets/c0bc7f09-7205-4ab2-93d5-f24afd857368)
+
+### 🔹 Power BI Dashboard
 ![PowerBi Dashboard](https://github.com/user-attachments/assets/963c5f84-1a0f-4175-9d53-94a9bdde8a35)
+
+### 🔹 Tableau Dashboard
 ![Tableau Dashboard](https://github.com/user-attachments/assets/eae1ecac-8a64-4f30-8bb2-3dbb1485d8f0)
 
 
